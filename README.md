@@ -109,3 +109,9 @@ Package versions are printed at the top of each Python notebook and at the end o
 ## License
 
 Code in this repository is released under the [MIT License](LICENSE). The datasets belong to their original authors and are subject to their own terms.
+
+## Project guide
+
+[Business requirements](ENGINEERING.md#business-requirements) · [Architecture](ENGINEERING.md#architecture) · [SDLC](ENGINEERING.md#software-development-lifecycle) · [Future enhancements](ENGINEERING.md#future-enhancements)
+
+The [MIT license](LICENSE) covers original contributions by Rupeshwar Rao. Other contributors retain their rights. Third-party code, course materials, datasets, media and dependencies remain subject to their respective terms.
